@@ -3,6 +3,9 @@
 body{
     background: rgb(30, 150, 0);
 }
+.navbar{
+    background-color: rgba(0, 102, 88, 0.712);
+}
 .carta{
     width: 600px;
     height: 800px;
@@ -10,10 +13,11 @@ body{
     flex-direction: column;
     justify-content: space-between;
     align-items: space-between;
+    font-size: 10px
     
 }
 #cardNumber{
-    font-size: 6em;
+    font-size: 10em;
     margin: 0;
     align-self: center;
 }
@@ -21,5 +25,5 @@ body{
      align-self: flex-end; 
 }
 .icon{
-    font-size: 6em;
+    font-size: 8em;
 }

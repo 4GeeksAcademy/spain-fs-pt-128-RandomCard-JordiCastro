@@ -22,11 +22,21 @@ window.onload = function () {
   let cardHeight = document.getElementById("cardHeight")
 
   cardWidth.addEventListener("change", function () {
+    if (cardWidth.value < 200) {
+      alert("Para poder visualizar bien la carta, el valor mínimo debe ser de 200px")
+    }else{
     card.style.width = cardWidth.value.toString() + "px"
+    adjustFont()
+    }
   })
 
   cardHeight.addEventListener("change", function () {
+    if (cardHeight.value < 200) {
+      alert("Para poder visualizar bien la carta, el valor mínimo debe ser de 200px")
+    }else{
     card.style.height = cardHeight.value.toString() + "px"
+    adjustFont()
+    }
   })
 
 };
@@ -61,4 +71,12 @@ function changeCard() {
     icon[0].style.color = "red";
     icon[1].style.color = "red";
   }
+}
+
+//Función implementada por Javier para que cambien las fuentes de los iconos y el número
+function adjustFont() {
+  const card = document.getElementById("card");
+  const minSide = Math.min(card.offsetWidth, card.offsetHeight);
+  //Cogemos el lado más pequeño de la carta para hacer el tamaño respecto a él
+  card.style.fontSize = (minSide * 0.02) + "px";
 }
