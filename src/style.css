@@ -1,5 +1,25 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: rgb(30, 150, 0);
+}
+.carta{
+    width: 600px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: space-between;
+    
+}
+#cardNumber{
+    font-size: 6em;
+    margin: 0;
+    align-self: center;
+}
+#icon2{
+     align-self: flex-end; 
+}
+.icon{
+    font-size: 6em;
 }
